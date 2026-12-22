@@ -1401,19 +1401,272 @@
             "grade_level": null
           }
         }
+      },
+      {
+        "timestamp": "2026-09-09T09:25:51.415732",
+        "input": {
+          "user_input_length": 79,
+          "history_length": 0
+        },
+        "output": "Lỗi: Không tìm thấy bước tóm tắt trong kế hoạch.",
+        "success": false,
+        "execution_time": 18.766546964645386,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "79865d04-9d7c-4661-b3fe-3cd2cf2a7a07",
+          "intent": {
+            "intent": null,
+            "summarization_type": null,
+            "grade_level": null
+          }
+        }
+      },
+      {
+        "timestamp": "2026-09-09T09:27:30.336135",
+        "input": {
+          "user_input_length": 3715,
+          "history_length": 0
+        },
+        "output": "Tôi không giỏi giang nhưng từ nhỏ đã thích đọc sách. Ngày xưa, khi học cấp 3 ở trường gần trường, bà chị tôi hay hỏi sách mà tôi không có. Tôi quyết định thuê sách để không bị chửi vì không đọc sách t",
+        "success": true,
+        "execution_time": 15.220621347427368,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "f1970bfb-265e-43e4-b16e-26aec27107f0",
+          "intent": {
+            "intent": "summarize",
+            "summarization_type": "abstractive",
+            "grade_level": 5,
+            "length_option": "medium"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-09-09T11:44:46.268047",
+        "input": {
+          "user_input_length": 7325,
+          "history_length": 0
+        },
+        "output": "Tiếng cu con khóc khiến vợ Hoàng trở nên lo lắng, Hoàng đưa con lên xe mầm non và cũng lên xe bus đưa đón công ty. Một ngày mới, Hoàng nhận được tin bão đã hình thành ngoài biển Đông và lao vào bờ. Cơ",
+        "success": true,
+        "execution_time": 93.47504878044128,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "f1970bfb-265e-43e4-b16e-26aec27107f0",
+          "intent": {
+            "intent": "summarize",
+            "summarization_type": "abstractive",
+            "grade_level": 5,
+            "length_option": "medium"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-09-18T08:38:47.203912",
+        "input": {
+          "user_input_length": 7325,
+          "history_length": 0
+        },
+        "output": "Tiếng cu con khóc làm vợ Hoàng trở nên lo lắng, chị đưa con lên xe mầm non và cũng lên xe bus đưa đón công ty. Một ngày mới, Hoàng nhận được tin bão đã hình thành ngoài biển Đông và lao vào bờ. Cơn bã",
+        "success": true,
+        "execution_time": 43.87963318824768,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "92657d36-fa05-4435-b9bd-6c5b8dfe05e7",
+          "intent": {
+            "intent": "summarize",
+            "summarization_type": "abstractive",
+            "grade_level": 5,
+            "length_option": "medium"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-09-18T10:27:53.580055",
+        "input": {
+          "user_input_length": 535,
+          "history_length": 0
+        },
+        "output": "Sau cuộc truy quét gái mại dâm, anh thấy Quỳnh tiểu thơ cùng lớp năm nào với mối tình đơn phương thầm lặng. Anh thắc mắc có phải cô không, nhưng cô đáp lại rằng không phải.\n\nĐánh giá:\n{'bertscore_prec",
+        "success": true,
+        "execution_time": 25.51399874687195,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "f1970bfb-265e-43e4-b16e-26aec27107f0",
+          "intent": {
+            "intent": "summarize",
+            "summarization_type": "abstractive",
+            "grade_level": 5,
+            "length_option": "medium"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-09-18T10:31:04.713883",
+        "input": {
+          "user_input_length": 9527,
+          "history_length": 2
+        },
+        "output": "Sáng hôm đó, Hoàng tỉnh dậy khi trời vừa ửng sáng, cảm thấy nhẹ nhõm vì đã bỏ quên giấc mơ. Anh rót nước và đứng bên cửa sổ, nghe tiếng chim ríu rít bên ngoài. Anh nhìn ra ngoài và thấy một chiếc tổ n",
+        "success": true,
+        "execution_time": 127.52717447280884,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "f1970bfb-265e-43e4-b16e-26aec27107f0",
+          "intent": {
+            "summarization_type": "abstractive",
+            "grade_level": 5,
+            "intent": "summarize",
+            "length_option": "medium"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-30T20:34:46.551398",
+        "input": {
+          "user_input_length": 1640,
+          "history_length": 0
+        },
+        "output": "Có một cậu bé muốn gặp Thượng Đế, nên cậu mang theo bánh Twinkie và nước trái cây để bắt đầu hành trình. Trên đường đi, cậu gặp một bà lão ngồi trong công viên, cậu mời bà một chiếc bánh vì thấy bà đó",
+        "success": true,
+        "execution_time": 26.03354549407959,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "651ea353-3112-4860-adcb-6fdae5441c5e",
+          "intent": {
+            "intent": "summarize",
+            "summarization_type": "abstractive",
+            "grade_level": 5,
+            "length_option": "medium"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-30T20:37:26.475102",
+        "input": {
+          "user_input_length": 39,
+          "history_length": 2
+        },
+        "output": "Có một cậu bé muốn gặp Thượng Đế, nên cậu mang theo bánh Twinkie và nước trái cây để bắt đầu hành trình. Cậu gặp một bà lão ngồi trong công viên, cậu mời bà một chiếc bánh vì thấy bà đói. Bà cầm bánh ",
+        "success": true,
+        "execution_time": 66.77671003341675,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "651ea353-3112-4860-adcb-6fdae5441c5e",
+          "intent": {
+            "intent": "adjust_difficulty",
+            "difficulty_action": "decrease"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-30T21:47:10.323403",
+        "input": {
+          "user_input_length": 1640,
+          "history_length": 0
+        },
+        "output": "Có một cậu bé muốn gặp Thượng Đế, nên cậu mang theo bánh Twinkie và nước trái cây để bắt đầu hành trình. Trên đường đi, cậu gặp một bà lão ngồi trong công viên, cậu mời bà một chiếc bánh vì thấy bà đó",
+        "success": true,
+        "execution_time": 27.60018754005432,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "08af6f64-26ca-415b-b0dc-703b87cc5d5e",
+          "intent": {
+            "intent": "summarize",
+            "summarization_type": "abstractive",
+            "grade_level": 5,
+            "length_option": "medium"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-30T21:50:40.425681",
+        "input": {
+          "user_input_length": 39,
+          "history_length": 2
+        },
+        "output": "Có một cậu bé muốn gặp Thượng Đế, nên cậu mang theo bánh Twinkie và nước trái cây để bắt đầu hành trình. Cậu gặp một bà lão ngồi trong công viên, cậu mời bà một chiếc bánh vì thấy bà đói. Bà cầm bánh ",
+        "success": true,
+        "execution_time": 72.12471508979797,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "08af6f64-26ca-415b-b0dc-703b87cc5d5e",
+          "intent": {
+            "intent": "adjust_difficulty",
+            "difficulty_action": "decrease"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-30T22:01:41.287970",
+        "input": {
+          "user_input_length": 1640,
+          "history_length": 0
+        },
+        "output": "Có một cậu bé muốn gặp Thượng Đế, nên cậu mang theo bánh Twinkie và nước trái cây để bắt đầu hành trình. Trên đường đi, cậu gặp một bà lão ngồi trong công viên, cậu mời bà một chiếc bánh vì thấy bà đó",
+        "success": true,
+        "execution_time": 21.105476140975952,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "670bd539-fda4-4768-abd8-a7a942dea00d",
+          "intent": {
+            "intent": "summarize",
+            "summarization_type": "abstractive",
+            "grade_level": 5,
+            "length_option": "medium"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-30T22:08:34.798555",
+        "input": {
+          "user_input_length": 1640,
+          "history_length": 0
+        },
+        "output": "Có một cậu bé muốn gặp Thượng Đế, nên cậu mang theo bánh Twinkie và nước trái cây để bắt đầu hành trình. Trên đường đi, cậu gặp một bà lão ngồi trong công viên, cậu mời bà một chiếc bánh vì thấy bà đó",
+        "success": true,
+        "execution_time": 26.128040313720703,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "826ecc71-bbf2-4d0c-8913-5747ed7fbdac",
+          "intent": {
+            "intent": "summarize",
+            "summarization_type": "abstractive",
+            "grade_level": 5,
+            "length_option": "medium"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-30T22:10:14.926079",
+        "input": {
+          "user_input_length": 39,
+          "history_length": 2
+        },
+        "output": "Có một cậu bé muốn gặp Thượng Đế, nên cậu mang theo bánh Twinkie và nước trái cây để bắt đầu hành trình. Cậu gặp một bà lão ngồi trong công viên, cậu mời bà một chiếc bánh vì thấy bà đói. Bà cầm bánh ",
+        "success": true,
+        "execution_time": 62.09895086288452,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "826ecc71-bbf2-4d0c-8913-5747ed7fbdac",
+          "intent": {
+            "intent": "adjust_difficulty",
+            "difficulty_action": "decrease"
+          }
+        }
       }
     ]
   },
   "stats": {
     "mas_graph": {
-      "total_uses": 72,
-      "successful": 61,
-      "failed": 11,
-      "success_rate": 0.8472222222222222,
-      "recent_success_rate": 1.0,
-      "avg_execution_time": 57.55410618252225,
-      "last_used": "2026-09-03T16:20:16.354546"
+      "total_uses": 85,
+      "successful": 73,
+      "failed": 12,
+      "success_rate": 0.8588235294117647,
+      "recent_success_rate": 0.95,
+      "avg_execution_time": 56.11936816608205,
+      "last_used": "2026-11-30T22:10:14.926079"
     }
   },
-  "updated_at": "2026-09-03T16:20:16.355052"
+  "updated_at": "2026-11-30T22:10:14.926079"
 }

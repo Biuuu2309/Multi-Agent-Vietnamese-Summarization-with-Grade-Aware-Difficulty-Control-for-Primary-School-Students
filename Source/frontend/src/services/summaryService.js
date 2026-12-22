@@ -195,15 +195,42 @@ export function parseChatResponse(response) {
       }
     }
 
+    // Tách summary + evaluation từ finalOutput khi adjust_difficulty (hoặc thiếu field riêng)
+    let summary = response.summary || '';
+    let evaluation = response.evaluation;
+    const evalMarker = '\n\nĐánh giá:\n';
+    if (typeof content === 'string' && content.includes(evalMarker)) {
+      const [summaryPart, evalPart] = content.split(evalMarker, 2);
+      if (!summary || !String(summary).trim()) {
+        summary = (summaryPart || '').trim();
+      }
+      const evalEmpty =
+        evaluation == null ||
+        evaluation === '' ||
+        evaluation === '{}' ||
+        evaluation === 'null';
+      if (evalEmpty && evalPart) {
+        evaluation = evalPart.trim();
+      }
+    }
+    if (
+      evaluation == null ||
+      evaluation === '' ||
+      evaluation === '{}' ||
+      evaluation === 'null'
+    ) {
+      evaluation = null;
+    }
+
     return {
       content,
       clarificationNeeded,
       clarificationQuestion,
       agentConfidences,
-      summary: response.summary,
+      summary,
       summaryImageUrl,
       imageUrl: response.imageUrl,
-      evaluation: response.evaluation,
+      evaluation,
       summaryType: response.summaryType,
       gradeLevel: response.gradeLevel,
       status: response.status,

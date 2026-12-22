@@ -623,6 +623,20 @@
         "confidence": 0.3,
         "timestamp": "2026-08-17T20:02:17.717847",
         "metadata": {}
+      },
+      {
+        "fact": "Hãy tóm tắt diễn giải văn bản sau theo lớp 5: Có một cậu bé muốn gặp Thượng Đế. Cậu biết rằng phải đi cả một quãng đường rất dài mới có thể đến được nơi ở của Người, nên gói ghém mang theo bên mình nh",
+        "source": "conversation_default_user",
+        "confidence": 0.3,
+        "timestamp": "2026-11-26T14:18:47.323374",
+        "metadata": {}
+      },
+      {
+        "fact": "Hãy tóm tắt diễn giải văn bản sau theo lớp 5: Có một cậu bé muốn gặp Thượng Đế. Cậu biết rằng phải đi cả một quãng đường rất dài mới có thể đến được nơi ở của Người, nên gói ghém mang theo bên mình nh",
+        "source": "conversation_default_user",
+        "confidence": 0.3,
+        "timestamp": "2026-11-26T14:18:47.340418",
+        "metadata": {}
       }
     ]
   },
@@ -671,6 +685,14 @@
       },
       {
         "pattern": {
+          "content_length": 48
+        },
+        "frequency": 6,
+        "timestamp": "2026-11-26T14:18:47.337413",
+        "metadata": {}
+      },
+      {
+        "pattern": {
           "content_length": 1465
         },
         "frequency": 5,
@@ -707,14 +729,6 @@
         },
         "frequency": 5,
         "timestamp": "2026-03-21T13:42:44.545483",
-        "metadata": {}
-      },
-      {
-        "pattern": {
-          "content_length": 48
-        },
-        "frequency": 5,
-        "timestamp": "2026-08-17T20:02:17.727870",
         "metadata": {}
       },
       {
@@ -832,5 +846,5 @@
     ]
   },
   "domain_knowledge": {},
-  "updated_at": "2026-08-17T20:02:17.727870"
+  "updated_at": "2026-11-26T14:18:47.340418"
 }

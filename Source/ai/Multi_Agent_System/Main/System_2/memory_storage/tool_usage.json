@@ -2473,19 +2473,132 @@
             "length_option": "medium"
           }
         }
+      },
+      {
+        "timestamp": "2026-11-26T13:59:19.779448",
+        "input": {
+          "user_input_length": 1641,
+          "history_length": 0
+        },
+        "output": "Có một cậu bé muốn gặp Thượng Đế, nên cậu mang theo bánh Twinkie và nước trái cây để bắt đầu hành trình. Trên đường đi, cậu gặp một bà lão ngồi trong công viên, bà đang ngắm chim bồ câu. Cậu bé ngồi c",
+        "success": true,
+        "execution_time": 27.186739206314087,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "29228332-9991-4e3d-bc06-2bb66d22e6c4",
+          "intent": {
+            "intent": "summarize",
+            "summarization_type": "abstractive",
+            "grade_level": 5,
+            "length_option": "medium"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-26T14:09:35.441600",
+        "input": {
+          "user_input_length": 39,
+          "history_length": 2
+        },
+        "output": "Có một cậu bé muốn gặp Thượng Đế, nên cậu mang theo bánh Twinkie và nước trái cây để bắt đầu hành trình. Cậu gặp một bà lão ngồi trong công viên, bà đang ngắm chim bồ câu. Và mời bà một chiếc bánh vì ",
+        "success": true,
+        "execution_time": 120.0245270729065,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "29228332-9991-4e3d-bc06-2bb66d22e6c4",
+          "intent": {
+            "intent": "adjust_difficulty",
+            "difficulty_action": "decrease"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-26T14:16:14.095749",
+        "input": {
+          "user_input_length": 39,
+          "history_length": 4
+        },
+        "output": "Có một cậu bé muốn gặp Thượng Đế, nên cậu mang theo bánh Twinkie và nước trái cây để bắt đầu hành trình. Cậu gặp một bà lão ngồi trong công viên, bà đang ngắm chim bồ câu. Và mời bà một chiếc bánh vì ",
+        "success": true,
+        "execution_time": 218.2953588962555,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "29228332-9991-4e3d-bc06-2bb66d22e6c4",
+          "intent": {
+            "intent": "adjust_difficulty",
+            "difficulty_action": "increase"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-26T14:16:44.462561",
+        "input": {
+          "user_input_length": 5,
+          "history_length": 6
+        },
+        "output": "Lỗi: Không tìm thấy bước tóm tắt trong kế hoạch.",
+        "success": false,
+        "execution_time": 15.756593942642212,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "29228332-9991-4e3d-bc06-2bb66d22e6c4",
+          "intent": {
+            "summarization_type": null,
+            "grade_level": null,
+            "intent": null
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-26T14:18:46.862749",
+        "input": {
+          "user_input_length": 1641,
+          "history_length": 8
+        },
+        "output": "Có một cậu bé muốn gặp Thượng Đế, nên cậu mang theo bánh Twinkie và nước trái cây để bắt đầu hành trình. Trên đường đi, cậu gặp một bà lão ngồi trong công viên, bà đang ngắm chim bồ câu. Cậu bé ngồi c",
+        "success": true,
+        "execution_time": 22.353681087493896,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "29228332-9991-4e3d-bc06-2bb66d22e6c4",
+          "intent": {
+            "summarization_type": "abstractive",
+            "grade_level": 5,
+            "intent": "summarize",
+            "length_option": "medium"
+          }
+        }
+      },
+      {
+        "timestamp": "2026-11-26T14:22:09.316173",
+        "input": {
+          "user_input_length": 39,
+          "history_length": 10
+        },
+        "output": "Có một em nhỏ muốn gặp Thượng Đế, nên cậu đưa theo hộp bánh ngọt và nước hoa quả để bắt đầu hành trình. Trên đường đi, cậu gặp một bà lão ngồi trong công viên, bà đang ngắm chim bồ câu. Cậu bé ngồi cạ",
+        "success": true,
+        "execution_time": 181.52179050445557,
+        "agent_name": "mas_system",
+        "context": {
+          "session_id": "29228332-9991-4e3d-bc06-2bb66d22e6c4",
+          "intent": {
+            "intent": "adjust_difficulty",
+            "difficulty_action": "increase"
+          }
+        }
       }
     ]
   },
   "stats": {
     "mas_graph": {
-      "total_uses": 142,
-      "successful": 125,
-      "failed": 17,
-      "success_rate": 0.8802816901408451,
-      "recent_success_rate": 0.6,
-      "avg_execution_time": 49.609783647765575,
-      "last_used": "2026-08-17T22:56:13.692541"
+      "total_uses": 148,
+      "successful": 130,
+      "failed": 18,
+      "success_rate": 0.8783783783783784,
+      "recent_success_rate": 0.65,
+      "avg_execution_time": 51.55221600468094,
+      "last_used": "2026-11-26T14:22:09.316173"
     }
   },
-  "updated_at": "2026-08-17T22:56:13.692541"
+  "updated_at": "2026-11-26T14:22:09.316173"
 }

@@ -87,7 +87,7 @@ export default function ChatboxMode({ summarySessionId, onSubmit, initialData, p
       });
 
       const parsed = parseChatResponse(response);
-      const hasResultBlock = parsed.summary || parsed.summaryImageUrl;
+      const hasResultBlock = !!(parsed.summary || parsed.summaryImageUrl || parsed.evaluation);
       const assistantMessage = {
         id: Date.now() + 1,
         role: 'assistant',
